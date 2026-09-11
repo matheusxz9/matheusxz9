@@ -58,4 +58,4 @@ Assistente em Python que usa Google Gemini para interpretar comandos falados e e
 
 ---
 
-*Disponível para oportunidades de desenvolvimento fullstack.*
+*Disponível para oportunidades de desenvolvimento backend.*
