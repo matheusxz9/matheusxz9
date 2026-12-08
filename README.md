@@ -24,7 +24,7 @@ Desenvolvendo soluções através de código, lógica e tecnologia.
 
 ## 🇧🇷 Sobre mim
 
-Olá! Sou Matheus William, estudante de **Tecnologia em Sistemas para Internet no IFRN**, apaixonado por tecnologia e desenvolvimento de software.
+Olá! Me chamo Matheus William, sou estudante de **Tecnologia em Sistemas para Internet no IFRN**, apaixonado por tecnologia e desenvolvimento de software.
 
 Tenho interesse especial no desenvolvimento Back-end, construção de APIs, arquitetura de sistemas e gerenciamento de bancos de dados.
 
