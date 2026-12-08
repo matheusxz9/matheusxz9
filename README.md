@@ -1,61 +1,127 @@
-# Olá, eu sou Matheus William
 
-Desenvolvedor **fullstack** de Cerro Corá/RN, Brasil. Construo sistemas reais que estão em produção — de APIs multi-tenant em .NET a catálogos digitais com FastAPI e assistentes de voz com IA.
+<div align="center">
 
-Fullstack developer from Brazil. I build real systems that are running in production — from multi-tenant .NET APIs to FastAPI digital catalogs and AI voice assistants.
+# 👨‍💻 Matheus William
 
----
+### Back-end Developer | Software Development Student
 
-## Tecnologias / Tech stack
+Building solutions through code, logic and technology.
 
-**Backend**
-- C# / .NET 8, ASP.NET Core, Entity Framework Core
-- Python, FastAPI, SQLAlchemy
-- Node.js, NestJS
-- PostgreSQL, JWT, BCrypt
+Desenvolvendo soluções através de código, lógica e tecnologia.
 
-**Frontend**
-- Vue 3 (Composition API)
-- React, TypeScript
-- Vite, Tailwind CSS, PWA
+<br>
 
-**Infra & Integrações**
-- Docker, GitHub Actions (CI/CD)
-- Cloudinary, Brevo (e-mail), WhatsApp API
-- Deploy: Hetzner, Vercel, Railway
+<a href="https://github.com/SEU-USUARIO">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/matheus-william-borges/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-**IA**
-- LLMs (Google Gemini), síntese/transcrição de voz
+</div>
 
 ---
 
-## Projetos em destaque / Featured projects
+## 🇧🇷 Sobre mim
 
-### Booking SaaS API — SaaS de agendamento multi-tenant
-Backend .NET 8 para uma plataforma de agendamentos que atende múltiplos salões (tenants) com planos, feature gating, rate limiting, lockout de login e criptografia AES-256-GCM dos segredos em repouso.
+Olá! Sou Matheus William, estudante de **Tecnologia em Sistemas para Internet no IFRN**, apaixonado por tecnologia e desenvolvimento de software.
 
-- C# · .NET 8 · PostgreSQL · EF Core · JWT · Docker
-- [github.com/matheusxz9/booking-saas-api](https://github.com/matheusxz9/booking-saas-api)
+Tenho interesse especial no desenvolvimento Back-end, construção de APIs, arquitetura de sistemas e gerenciamento de bancos de dados.
 
-### Catálogo Digital — e-commerce de produtos e serviços
-Aplicação fullstack em produção (studiobellamizi.com.br): catálogo com busca, promoções, favoritos, upload de imagens via Cloudinary, painel admin com JWT e PWA.
+Atualmente, estou aprimorando meus conhecimentos em desenvolvimento de aplicações, boas práticas de programação e construção de soluções eficientes e escaláveis.
 
-- Python · FastAPI · PostgreSQL · Vue 3 · Cloudinary · Docker
-- [github.com/matheusxz9/catalogo-digital](https://github.com/matheusxz9/catalogo-digital) · [demo](https://www.studiobellamizi.com.br)
+- 🎓 Tecnologia em Sistemas para Internet — IFRN.
+- 💻 Foco em desenvolvimento Back-end.
+- 🚀 Sempre aprendendo e desenvolvendo novos projetos.
+- 🤝 Aberto a oportunidades de estágio e colaboração em projetos.
 
-### Assistant Voice — assistente de voz com IA
-Assistente em Python que usa Google Gemini para interpretar comandos falados e executar ações no sistema operacional, com respostas por síntese de voz.
+## 🇺🇸 About me
 
-- Python · Gemini (LLM) · SpeechRecognition · edge-tts
-- [github.com/matheusxz9/assistant-voice](https://github.com/matheusxz9/assistant-voice)
+Hello! I'm Matheus William, an Internet Systems Technology student at IFRN, passionate about technology and software development.
+
+I have a special interest in Back-end development, API development, software architecture and database management.
+
+I'm currently improving my skills in application development, programming best practices and building efficient and scalable solutions.
+
+- 🎓 Internet Systems Technology student — IFRN.
+- 💻 Focused on Back-end development.
+- 🚀 Always learning and building new projects.
+- 🤝 Open to internship opportunities and project collaborations.
 
 ---
 
-## Contato / Contact
+## 🛠️ Tecnologias e ferramentas | Technologies & Tools
 
-- Email: matheuswilliambr987@gmail.com
-- GitHub: [github.com/matheusxz9](https://github.com/matheusxz9)
+### Back-end
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nestjs,python,fastapi,nodejs&theme=dark" />
+</div>
+
+### Front-end
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=vue,ts,js,html,css,tailwind&theme=dark" />
+</div>
+
+### Databases
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&theme=dark" />
+</div>
+
+### Tools & Development Environment
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,linux,docker&theme=dark" />
+</div>
 
 ---
 
-*Disponível para oportunidades de desenvolvimento backend.*
+## 📌 Projetos em destaque | Featured Projects
+
+Aqui você encontrará alguns dos projetos que desenvolvi durante minha jornada de aprendizado, explorando diferentes tecnologias e conceitos de desenvolvimento de software.
+
+Here you'll find some of the projects I've developed throughout my learning journey, exploring different technologies and software development concepts.
+
+> Adicione aqui seus principais repositórios utilizando links e descrições dos projetos.
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+## 📫 Contact | Contato
+
+<div align="center">
+
+Let's connect and build something great together!
+
+Vamos nos conectar e construir algo incrível juntos!
+
+<a href="https://www.linkedin.com/in/matheus-william-borges/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/SEU-USUARIO">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+**"Always learning. Always building. Always evolving."**
+
+</div>
